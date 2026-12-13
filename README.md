@@ -16,9 +16,9 @@ I'm Derek, a professor at NYU, teaching Machine Learning in Financial Engineerin
   <td width="50%">  
  
 <!-- feed start -->
+- Dec 08 - [Quant Letter: Dec 2026, Week-1](https://blog.ml-quant.com/p/quant-letter-dec-2026-week-1)
+- Nov 30 - [Quant Letter: Nov 2026, Week-4](https://blog.ml-quant.com/p/quant-letter-nov-2026-week-4)
 - Oct 23 - [Quant Letter: Oct 2026, Week-3](https://blog.ml-quant.com/p/quant-letter-oct-2026-week-3)
-- Sep 25 - [Quant Letter: Sep 2026, Week-3](https://blog.ml-quant.com/p/quant-letter-sep-2026-week-3)
-- Jun 19 - [Quant Letter: June 2026, Week-2](https://blog.ml-quant.com/p/quant-letter-june-2026-week-2)
 <!-- feed end -->
 
   </td>
@@ -41,7 +41,7 @@ I'm Derek, a professor at NYU, teaching Machine Learning in Financial Engineerin
   </td>
   <td width="50%">
   
-Since joining Github, I pushed **34270** commits, opened **256** issues, received **25297** stars across **109** personal projects and contributed to **20** public repositories.
+Since joining Github, I pushed **34274** commits, opened **256** issues, received **25299** stars across **109** personal projects and contributed to **20** public repositories.
 
   </td>
   </table>
