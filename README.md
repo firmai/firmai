@@ -41,7 +41,7 @@ I'm Derek, a professor at NYU, teaching Machine Learning in Financial Engineerin
   </td>
   <td width="50%">
   
-Since joining Github, I pushed **35497** commits, opened **256** issues, received **25308** stars across **114** personal projects and contributed to **20** public repositories.
+Since joining Github, I pushed **35513** commits, opened **256** issues, received **25309** stars across **114** personal projects and contributed to **20** public repositories.
 
   </td>
   </table>
